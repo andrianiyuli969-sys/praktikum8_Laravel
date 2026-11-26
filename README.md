@@ -43,5 +43,5 @@ Pastikan sudah terpasang:
 
 ## Catatan
 
-- File `.env`, folder `vendor/`, dan `node_modules/` tidak disertakan di repository ini (sengaja di-ignore oleh Git). Gunakan langkah instalasi di atas untuk menyiapkannya.
+- File `.env`, folder `vendor/`, dan `node_modules/` tidak disertakan di repository ini (sengaja di-ignore oleh Git).
 
