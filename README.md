@@ -6,7 +6,7 @@ Project ini dibuat untuk memenuhi tugas **Praktikum 8** menggunakan framework **
 
 - **Nama** :  Yuli Andriani
 - **NIM** : 2511501042
-- **Mata Kuliah** : pemrograman Fullstack
+- **Mata Kuliah** : pemrograman FullStack
 
 ## Teknologi yang Digunakan
 
